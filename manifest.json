@@ -1,0 +1,35 @@
+{
+  "name": "VigíaCam — Cámara de Vigilancia PWA",
+  "short_name": "VigíaCam",
+  "description": "Convierte un celular en cámara de vigilancia unidireccional y obsérvalo desde otro celular sin videollamada.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#06090f",
+  "theme_color": "#06090f",
+  "lang": "es",
+  "categories": ["utilities", "security", "video"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512 any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Modo Cámara (Emisor)",
+      "short_name": "Cámara",
+      "url": "./?mode=camera",
+      "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "Modo Monitor (Visor)",
+      "short_name": "Monitor",
+      "url": "./?mode=monitor",
+      "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+    }
+  ]
+}
